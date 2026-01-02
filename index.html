@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Quiz Redux DevTools</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <!-- Header -->
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo">RD</div>
+        <div class="brand-text">
+          <h1>Quiz Redux DevTools</h1>
+          
+        </div>
+      </div>
+      <div class="pill" id="modePill" aria-live="polite">Mode: —</div>
+    </header>
+
+    <!-- Card -->
+    <section class="card" id="card">
+      <!-- Start Screen -->
+      <div id="screenStart" class="screen">
+        <h2>Choisis un mode</h2>
+        
+
+        <div class="mode-grid">
+          <button class="btn btn-primary" id="btnTheory">
+            <span class="btn-title">Théorie</span>
+          </button>
+
+          <button class="btn btn-secondary" id="btnPractice">
+            <span class="btn-title">Pratique</span>
+          </button>
+        </div>
+
+        <div class="footer-hint">
+          <span class="dot"></span>
+          <span>Score final sur 10</span>
+        </div>
+      </div>
+
+      <!-- Quiz Screen -->
+      <div id="screenQuiz" class="screen hidden">
+        <div class="quiz-head">
+          <div class="progress">
+            <div class="progress-top">
+              <span id="qCounter">Question 1/10</span>
+              <span id="qCategory" class="muted">—</span>
+            </div>
+            <div class="bar" aria-hidden="true">
+              <div class="bar-fill" id="barFill"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="question-box">
+          <h2 id="questionText">—</h2>
+          <div class="options" id="options"></div>
+        </div>
+
+        <div class="actions">
+          <button class="btn btn-ghost" id="btnBackToMenu">Menu</button>
+          <button class="btn btn-primary" id="btnNext" disabled>Suivant</button>
+        </div>
+      </div>
+
+      <!-- Result Screen -->
+      <div id="screenResult" class="screen hidden">
+        <h2>Résultat</h2>
+        <p class="score">
+          Ton score : <span id="scoreValue">0</span><span class="muted">/10</span>
+        </p>
+
+        <div class="result-actions">
+          <button class="btn btn-primary" id="btnRestartTheory">Recommencer (Théorie)</button>
+          <button class="btn btn-secondary" id="btnRestartPractice">Recommencer (Pratique)</button>
+          <button class="btn btn-ghost" id="btnGoMenu">Retour au menu</button>
+        </div>
+
+      </div>
+    </section>
+
+    <footer class="credits">
+      <span class="muted small">Réalisé par "imanatt et mehdi "</span>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
